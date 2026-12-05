@@ -19,7 +19,7 @@ The **Travel and Tourism Website** is a simple website that introduces visitors 
 ## Project Files
 - `Tourism.html` – webpage structure and content
 - `Tourism.css` – website styling
-- `tourism.js` – JavaScript file referenced by the HTML page (include this file if you use the `showMessage()` button function)
+-
 
 ## How to Run
 1. Keep the HTML and CSS files in the same folder.
